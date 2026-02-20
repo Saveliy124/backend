@@ -1,0 +1,48 @@
+$primary-color: #3498db;
+$font-size-large: 18px;
+$border-radius: 8px;
+
+@mixin button-base($bg-color, $text-color) {
+    background-color: $bg-color;
+    color: $text-color;
+    border: none;
+    padding: 10px 20px;
+    border-radius: $border-radius;
+    cursor: pointer;
+    font-size: $font-size-large;
+    transition: 0.3s;
+
+    &:hover {
+        opacity: 0.8;
+    }
+}
+
+.card {
+    border: 1px solid #ddd;
+    border-radius: $border-radius;
+    padding: 20px;
+    max-width: 300px;
+    text-align: center;
+
+    &__image {
+        width: 100%;
+        border-radius: $border-radius;
+    }
+
+    &__title {
+        font-size: 24px;
+        color: $primary-color;
+        margin: 15px 0 10px;
+    }
+
+    &__description {
+        font-size: 14px;
+        color: #666;
+        line-height: 1.5;
+    }
+
+    &__button {
+        @include button-base($primary-color, white);
+        margin-top: 15px;
+    }
+}

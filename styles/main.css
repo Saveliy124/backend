@@ -1,0 +1,39 @@
+.card {
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  padding: 20px;
+  max-width: 300px;
+  text-align: center;
+}
+.card__image {
+  width: 100%;
+  border-radius: 8px;
+}
+.card__title {
+  font-size: 24px;
+  color: #3498db;
+  margin: 15px 0 10px;
+}
+.card__description {
+  font-size: 14px;
+  color: #666;
+  line-height: 1.5;
+}
+.card__button {
+  background-color: #3498db;
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 18px;
+  transition: 0.3s;
+}
+.card__button:hover {
+  opacity: 0.8;
+}
+.card__button {
+  margin-top: 15px;
+}
+
+/*# sourceMappingURL=main.css.map */
